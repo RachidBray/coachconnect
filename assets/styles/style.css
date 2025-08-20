@@ -1,0 +1,29 @@
+
+/* @todo: This CSS rule can be deprecated when border control is implemented
+* Set border color for form inputs 
+*/
+.form-select,
+.form-control:not(.submit) {
+	border-color: #e6e5e8 !important;
+}
+
+/* @todo: This CSS rule can be deprecated when border control is implemented
+* Set border radius for form submit button
+*/
+button[type="submit"] {
+    border-radius: 30px;
+}
+
+
+/* Style latest posts widgets */
+
+.wp-block-latest-posts.wp-block-latest-posts__list li {
+	margin-bottom: 20px;
+	overflow: auto;
+}
+
+/* Respect inherited color style for geodir post meta links */
+.geodir_post_meta a:hover,
+.geodir_post_meta a {
+	color: inherit;
+}
